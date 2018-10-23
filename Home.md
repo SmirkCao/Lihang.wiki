@@ -1,1 +1,1 @@
-Welcome to the Lihang wiki!
+- [one-hot encoding](https://github.com/SmirkCao/Lihang/tree/master/CH09)
